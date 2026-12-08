@@ -1,0 +1,13 @@
+{
+  "name": "memory2wiki",
+  "description": "Claude Code's project memory as the project's wiki: visible, readable, separate from your branches.",
+  "version": "0.2.0",
+  "author": {
+    "name": "cycanics",
+    "url": "https://github.com/cycanics"
+  },
+  "homepage": "https://github.com/cycanics/memory2wiki",
+  "repository": "https://github.com/cycanics/memory2wiki",
+  "license": "MIT",
+  "keywords": ["memory", "wiki", "git", "sync", "hooks"]
+}

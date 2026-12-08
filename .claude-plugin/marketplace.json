@@ -1,0 +1,15 @@
+{
+  "name": "memory2wiki",
+  "description": "Keep a project's Claude Code memory in the project's wiki",
+  "owner": {
+    "name": "cycanics",
+    "url": "https://github.com/cycanics"
+  },
+  "plugins": [
+    {
+      "name": "memory2wiki",
+      "description": "Claude Code's project memory as the project's wiki: visible, readable, separate from your branches.",
+      "source": "./plugins/memory2wiki"
+    }
+  ]
+}

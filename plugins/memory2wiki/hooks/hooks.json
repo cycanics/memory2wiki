@@ -1,0 +1,27 @@
+{
+  "description": "memory2wiki - keeps the project's Claude Code memory in the memory/ folder of the project's wiki",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/memory2wiki.sh\" start",
+            "timeout": 120
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/memory2wiki.sh\" stop",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}
